@@ -1,0 +1,42 @@
+body{ 
+	font-family:Arial;
+	text-align:left;
+	color:white;
+}
+body{ 
+	background-image:url("winterbg.jpg");
+}
+
+h2,h1,h3{
+	font-family: "Barriecito", system-ui;
+	text-align:left;
+	color:white;
+	font-weight: 400;
+	font-style: normal;
+}
+
+a:hover{
+	font-size:18px;
+	color:white;
+}
+a{
+	font-size:18px;
+	color:crimson;
+}
+
+.bottom{
+	background-color:mediumturquoise;
+}
+
+.top{
+	background-color:crimson;
+}
+
+p,li,a{
+  font-family: "Agrave Pro", cursive;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+
